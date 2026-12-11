@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" version="2.0" viewBox="0 0 1400 820" width="640" height="374.86">
+  <rect x="0" y="0" width="1400" height="820" fill="white" stroke-width="0" stroke="none" />
+  <text x="80" y="40" font-family="Verdana" font-size="22" style="font-weight: bold;">Altimetría: Dos Hermanas a Sevilla</text>
+  <text x="80" y="70" font-family="Verdana" font-size="14" style="none">Desnivel positivo: 1084 m</text>
+  <line x1="80" y1="400" x2="1340" y2="400" stroke="black" stroke-width="2" />
+  <line x1="80" y1="400" x2="80" y2="100" stroke="black" stroke-width="2" />
+  <line x1="80.0" y1="400" x2="80.0" y2="406" stroke="black" stroke-width="1" />
+  <text x="72.0" y="420" font-family="Verdana" font-size="11" style="none">0</text>
+  <line x1="216.2" y1="400" x2="216.2" y2="406" stroke="black" stroke-width="1" />
+  <text x="208.2" y="420" font-family="Verdana" font-size="11" style="none">20</text>
+  <line x1="352.4" y1="400" x2="352.4" y2="406" stroke="black" stroke-width="1" />
+  <text x="344.4" y="420" font-family="Verdana" font-size="11" style="none">40</text>
+  <line x1="488.6" y1="400" x2="488.6" y2="406" stroke="black" stroke-width="1" />
+  <text x="480.6" y="420" font-family="Verdana" font-size="11" style="none">60</text>
+  <line x1="624.9" y1="400" x2="624.9" y2="406" stroke="black" stroke-width="1" />
+  <text x="616.9" y="420" font-family="Verdana" font-size="11" style="none">80</text>
+  <line x1="761.1" y1="400" x2="761.1" y2="406" stroke="black" stroke-width="1" />
+  <text x="753.1" y="420" font-family="Verdana" font-size="11" style="none">100</text>
+  <line x1="897.3" y1="400" x2="897.3" y2="406" stroke="black" stroke-width="1" />
+  <text x="889.3" y="420" font-family="Verdana" font-size="11" style="none">120</text>
+  <line x1="1033.5" y1="400" x2="1033.5" y2="406" stroke="black" stroke-width="1" />
+  <text x="1025.5" y="420" font-family="Verdana" font-size="11" style="none">140</text>
+  <line x1="1169.7" y1="400" x2="1169.7" y2="406" stroke="black" stroke-width="1" />
+  <text x="1161.7" y="420" font-family="Verdana" font-size="11" style="none">160</text>
+  <line x1="1305.9" y1="400" x2="1305.9" y2="406" stroke="black" stroke-width="1" />
+  <text x="1297.9" y="420" font-family="Verdana" font-size="11" style="none">180</text>
+  <text x="1350" y="420" font-family="Verdana" font-size="11" style="none">km</text>
+  <line x1="74" y1="400.0" x2="80" y2="400.0" stroke="black" stroke-width="1" />
+  <line x1="80" y1="400.0" x2="1340" y2="400.0" stroke="lightgray" stroke-width="1" />
+  <text x="45" y="404.0" font-family="Verdana" font-size="11" style="none">0</text>
+  <line x1="74" y1="350.0" x2="80" y2="350.0" stroke="black" stroke-width="1" />
+  <line x1="80" y1="350.0" x2="1340" y2="350.0" stroke="lightgray" stroke-width="1" />
+  <text x="45" y="354.0" font-family="Verdana" font-size="11" style="none">50</text>
+  <line x1="74" y1="300.0" x2="80" y2="300.0" stroke="black" stroke-width="1" />
+  <line x1="80" y1="300.0" x2="1340" y2="300.0" stroke="lightgray" stroke-width="1" />
+  <text x="45" y="304.0" font-family="Verdana" font-size="11" style="none">100</text>
+  <line x1="74" y1="250.0" x2="80" y2="250.0" stroke="black" stroke-width="1" />
+  <line x1="80" y1="250.0" x2="1340" y2="250.0" stroke="lightgray" stroke-width="1" />
+  <text x="45" y="254.0" font-family="Verdana" font-size="11" style="none">150</text>
+  <line x1="74" y1="200.0" x2="80" y2="200.0" stroke="black" stroke-width="1" />
+  <line x1="80" y1="200.0" x2="1340" y2="200.0" stroke="lightgray" stroke-width="1" />
+  <text x="45" y="204.0" font-family="Verdana" font-size="11" style="none">200</text>
+  <line x1="74" y1="150.0" x2="80" y2="150.0" stroke="black" stroke-width="1" />
+  <line x1="80" y1="150.0" x2="1340" y2="150.0" stroke="lightgray" stroke-width="1" />
+  <text x="45" y="154.0" font-family="Verdana" font-size="11" style="none">250</text>
+  <line x1="74" y1="100.0" x2="80" y2="100.0" stroke="black" stroke-width="1" />
+  <line x1="80" y1="100.0" x2="1340" y2="100.0" stroke="lightgray" stroke-width="1" />
+  <text x="45" y="104.0" font-family="Verdana" font-size="11" style="none">300</text>
+  <text x="50" y="85" font-family="Verdana" font-size="11" style="none">m</text>
+  <polyline points="80.0,400 80.0,367.0 124.3,390.0 142.7,390.0 210.1,349.0 213.5,364.0 244.8,343.0 351.1,305.0 356.5,283.0 423.9,222.0 454.6,199.0 475.0,191.0 490.7,203.0 573.8,301.0 679.4,336.0 795.1,331.0 800.6,332.0 825.1,293.0 867.3,268.0 891.2,232.0 967.4,193.0 992.6,270.0 1128.9,380.0 1190.2,385.0 1203.8,388.0 1224.9,388.0 1269.8,391.0 1310.7,390.0 1340.0,390.0 1340.0,400 80.0,400" stroke="red" stroke-width="2" fill="#f4a6a6" />
+  <line x1="80.0" y1="367.0" x2="80.0" y2="430" stroke="gray" stroke-width="1" />
+  <text x="76.0" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Dos Hermanas (33 m)</text>
+  <line x1="124.3" y1="390.0" x2="124.3" y2="430" stroke="gray" stroke-width="1" />
+  <text x="120.3" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Los Palacios y Villafranca (10 m)</text>
+  <line x1="213.5" y1="364.0" x2="213.5" y2="430" stroke="gray" stroke-width="1" />
+  <text x="209.5" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Utrera (36 m)</text>
+  <line x1="356.5" y1="283.0" x2="356.5" y2="430" stroke="gray" stroke-width="1" />
+  <text x="352.5" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">El Coronil (117 m)</text>
+  <line x1="454.6" y1="199.0" x2="454.6" y2="430" stroke="gray" stroke-width="1" />
+  <text x="450.6" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Caleras de la Sierra (201 m)</text>
+  <line x1="475.0" y1="191.0" x2="475.0" y2="430" stroke="gray" stroke-width="1" />
+  <text x="471.0" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Guadaira (209 m)</text>
+  <line x1="490.7" y1="203.0" x2="490.7" y2="430" stroke="gray" stroke-width="1" />
+  <text x="486.7" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Morón de la Frontera (197 m)</text>
+  <line x1="800.6" y1="332.0" x2="800.6" y2="430" stroke="gray" stroke-width="1" />
+  <text x="796.6" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Alcalá de Guadaíra (68 m)</text>
+  <line x1="867.3" y1="268.0" x2="867.3" y2="430" stroke="gray" stroke-width="1" />
+  <text x="863.3" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Mairena del Alcor (132 m)</text>
+  <line x1="891.2" y1="232.0" x2="891.2" y2="430" stroke="gray" stroke-width="1" />
+  <text x="887.2" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">El Viso del Alcor (168 m)</text>
+  <line x1="967.4" y1="193.0" x2="967.4" y2="430" stroke="gray" stroke-width="1" />
+  <text x="963.4" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Carmona (207 m)</text>
+  <line x1="1203.8" y1="388.0" x2="1203.8" y2="430" stroke="gray" stroke-width="1" />
+  <text x="1199.8" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">San José de la Rinconada - Sprint intermedio (12 m)</text>
+  <line x1="1224.9" y1="388.0" x2="1224.9" y2="430" stroke="gray" stroke-width="1" />
+  <text x="1220.9" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">La Rinconada (12 m)</text>
+  <line x1="1269.8" y1="391.0" x2="1269.8" y2="430" stroke="gray" stroke-width="1" />
+  <text x="1265.8" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Entrada en Sevilla (9 m)</text>
+  <line x1="1310.7" y1="390.0" x2="1310.7" y2="430" stroke="gray" stroke-width="1" />
+  <text x="1306.7" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Ronda de Triana (10 m)</text>
+  <line x1="1340.0" y1="390.0" x2="1340.0" y2="430" stroke="gray" stroke-width="1" />
+  <text x="1336.0" y="435" font-family="Verdana" font-size="11" style="writing-mode: tb; glyph-orientation-vertical: 0;">Sevilla (10 m)</text>
+</svg>

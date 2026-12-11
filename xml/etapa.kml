@@ -1,0 +1,496 @@
+<?xml version='1.0' encoding='utf-8'?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Dos Hermanas a Sevilla</name>
+    <Placemark>
+      <name>Salida: Dos Hermanas</name>
+      <description>Salida de la etapa. Km 0</description>
+      <Style>
+        <IconStyle>
+          <color>ff0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.9411,37.3112,33.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Los Palacios y Villafranca</name>
+      <description>Punto anónimo. Km 6.5</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.9245,37.1582,10.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 2</name>
+      <description>Punto anónimo. Km 9.2</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.9,37.1659,10.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 3</name>
+      <description>Punto anónimo. Km 19.1</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.7824,37.1851,51.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Utrera</name>
+      <description>Punto anónimo. Km 19.6</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.7818,37.1825,36.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 5</name>
+      <description>Punto anónimo. Km 24.2</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.7697,37.1608,57.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 6</name>
+      <description>Punto anónimo. Km 39.8</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.6409,37.0823,95.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Coronil</name>
+      <description>Punto anónimo. Km 40.6</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.633,37.0797,117.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 8</name>
+      <description>Punto anónimo. Km 50.5</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.5385,37.0631,178.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Caleras de la Sierra</name>
+      <description>Punto anónimo. Km 55.0</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.5062,37.0887,201.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Guadaira</name>
+      <description>Punto anónimo. Km 58.0</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.4724,37.1055,209.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Morón de la Frontera</name>
+      <description>Punto anónimo. Km 60.3</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.456,37.1215,197.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 12</name>
+      <description>Punto anónimo. Km 72.5</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.5865,37.1437,99.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 13</name>
+      <description>Punto anónimo. Km 88.0</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.7079,37.2278,64.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 14</name>
+      <description>Punto anónimo. Km 105.0</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.8327,37.3407,69.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Alcalá de Guadaíra</name>
+      <description>Punto anónimo. Km 105.8</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.8408,37.3398,68.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 16</name>
+      <description>Punto anónimo. Km 109.4</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.8152,37.3513,107.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Mairena del Alcor</name>
+      <description>Punto anónimo. Km 115.6</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.7489,37.3731,132.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>El Viso del Alcor</name>
+      <description>Punto anónimo. Km 119.1</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.7225,37.3892,168.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Carmona</name>
+      <description>Punto anónimo. Km 130.3</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.6413,37.4718,207.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 20</name>
+      <description>Punto anónimo. Km 134.0</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.6724,37.488,130.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 21</name>
+      <description>Punto anónimo. Km 154.0</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.8715,37.5501,20.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Punto 22</name>
+      <description>Punto anónimo. Km 163.0</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.9411,37.4998,15.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>La Rinconada</name>
+      <description>Punto anónimo. Km 168.1</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.9815,37.4867,12.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Entrada en Sevilla</name>
+      <description>Punto anónimo. Km 174.7</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.9718,37.4402,9.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Ronda de Triana</name>
+      <description>Punto anónimo. Km 180.7</description>
+      <Style>
+        <IconStyle>
+          <color>ff00ffff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.9757,37.3978,10.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>San José de la Rinconada</name>
+      <description>Sprint intermedio. Km 165.0</description>
+      <Style>
+        <IconStyle>
+          <color>ffff0000</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.9417,37.4865,12.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Meta: Sevilla</name>
+      <description>Meta de la etapa. Km 185.0</description>
+      <Style>
+        <IconStyle>
+          <color>ff0000ff</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.9928,37.3778,10.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
+      <name>Recorrido de la etapa</name>
+      <Style>
+        <LineStyle>
+          <color>ff0000ff</color>
+          <width>5</width>
+        </LineStyle>
+      </Style>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellate>1</tessellate>
+        <coordinates>-5.9411,37.3112,33.0
+-5.9245,37.1582,10.0
+-5.9,37.1659,10.0
+-5.7824,37.1851,51.0
+-5.7818,37.1825,36.0
+-5.7697,37.1608,57.0
+-5.6409,37.0823,95.0
+-5.633,37.0797,117.0
+-5.5385,37.0631,178.0
+-5.5062,37.0887,201.0
+-5.4724,37.1055,209.0
+-5.456,37.1215,197.0
+-5.5865,37.1437,99.0
+-5.7079,37.2278,64.0
+-5.8327,37.3407,69.0
+-5.8408,37.3398,68.0
+-5.8152,37.3513,107.0
+-5.7489,37.3731,132.0
+-5.7225,37.3892,168.0
+-5.6413,37.4718,207.0
+-5.6724,37.488,130.0
+-5.8715,37.5501,20.0
+-5.9411,37.4998,15.0
+-5.9417,37.4865,12.0
+-5.9815,37.4867,12.0
+-5.9718,37.4402,9.0
+-5.9757,37.3978,10.0
+-5.9928,37.3778,10.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>

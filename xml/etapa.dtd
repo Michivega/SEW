@@ -1,0 +1,61 @@
+<!ELEMENT etapa (nombre, numero, longitud, fecha, ganador, desnivel, ciudad_salida, ciudad_llegada, tipo, referencias, galeria_fotografias, galeria_videos, galeria_sonidos, coordenadas_salida, coordenadas_meta, hitos, puntos_anonimos, clasificacion_etapa_individual, clasificacion_general_individual, clasificacion_general_equipos)>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT numero (#PCDATA)>
+<!ELEMENT longitud (#PCDATA)>
+<!ATTLIST longitud unidad CDATA #REQUIRED>
+<!ELEMENT fecha (#PCDATA)>
+<!ELEMENT ganador (tiempo, velocidad_media)>
+<!ELEMENT tiempo (#PCDATA)>
+<!ELEMENT velocidad_media (#PCDATA)>
+<!ATTLIST velocidad_media unidad CDATA #REQUIRED>
+<!ELEMENT desnivel (#PCDATA)>
+<!ATTLIST desnivel unidad CDATA #REQUIRED>
+<!ELEMENT ciudad_salida (#PCDATA)>
+<!ELEMENT ciudad_llegada (#PCDATA)>
+<!ELEMENT tipo (#PCDATA)>
+
+<!ELEMENT referencias (referencia, referencia, referencia+)>
+<!ELEMENT referencia (#PCDATA)>
+
+<!ELEMENT galeria_fotografias (fotografia, (fotografia, (fotografia, (fotografia, fotografia?)?)?)?)>
+<!ELEMENT fotografia (#PCDATA)>
+
+<!ELEMENT galeria_videos (video, (video, video?)?)>
+<!ELEMENT video (#PCDATA)>
+
+<!ELEMENT galeria_sonidos (sonido, (sonido, sonido?)?)>
+<!ELEMENT sonido (#PCDATA)>
+
+<!ELEMENT coordenadas_salida (longitud_geo, latitud, altitud)>
+<!ELEMENT coordenadas_meta (longitud_geo, latitud, altitud)>
+<!ELEMENT longitud_geo (#PCDATA)>
+<!ATTLIST longitud_geo unidad CDATA #REQUIRED>
+<!ELEMENT latitud (#PCDATA)>
+<!ATTLIST latitud unidad CDATA #REQUIRED>
+<!ELEMENT altitud (#PCDATA)>
+<!ATTLIST altitud unidad CDATA #REQUIRED>
+
+<!ELEMENT hitos (hito*)>
+<!ELEMENT hito (nombre_hito, tipo_hito, longitud_geo, latitud, altitud, distancia)>
+<!ELEMENT nombre_hito (#PCDATA)>
+<!ELEMENT tipo_hito (#PCDATA)>
+<!ELEMENT distancia (#PCDATA)>
+<!ATTLIST distancia unidad CDATA #REQUIRED>
+
+<!ELEMENT puntos_anonimos (punto*)>
+<!ELEMENT punto (nombre_punto?, longitud_geo, latitud, altitud, distancia)>
+<!ELEMENT nombre_punto (#PCDATA)>
+
+<!ELEMENT clasificacion_etapa_individual (ciclista, ciclista, ciclista)>
+<!ELEMENT clasificacion_general_individual (ciclista, ciclista, ciclista)>
+<!ELEMENT clasificacion_general_equipos (equipo, equipo, equipo)>
+
+<!ELEMENT ciclista (nombre_ciclista, equipo_ciclista, (tiempo | diferencia_tiempo))>
+<!ATTLIST ciclista posicion CDATA #REQUIRED>
+<!ELEMENT nombre_ciclista (#PCDATA)>
+<!ELEMENT equipo_ciclista (#PCDATA)>
+<!ELEMENT diferencia_tiempo (#PCDATA)>
+
+<!ELEMENT equipo (nombre_equipo, (tiempo | diferencia_tiempo))>
+<!ATTLIST equipo posicion CDATA #REQUIRED>
+<!ELEMENT nombre_equipo (#PCDATA)>

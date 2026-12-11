@@ -1,0 +1,285 @@
+/* ***************************************/
+/*           LaVuelta2026                */
+/*          Estilos layout               */
+/* ***************************************/
+/*    DATOS ESTUDIANTE                   */
+/* --------------------------------------*/
+/*  Nombre y Apellidos: Miguel González Sáez-Benito */
+/*  Correo electrónico (uniovi): UO307498@uniovi.es */
+/*  Grupo de laboratorio: 3              */
+/* ***************************************/
+
+/* ---------------------------------------------------------------- */
+/* Ejercicio 6: posicionamiento general del proyecto (Grid Areas)   */
+/* ---------------------------------------------------------------- */
+
+/* Especificidad: 001 */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    grid-template-areas:
+        "cabecera"
+        "herramientas"
+        "migas"
+        "contenido"
+        "pie";
+    grid-template-rows: auto auto auto 1fr auto;
+}
+
+/* Especificidad: 002 */
+body > header {
+    grid-area: cabecera;
+}
+
+/* P11 Ejercicio 1: área Herramientas (Buscador y Admin) a la derecha, debajo de la cabecera */
+/* Especificidad: 002 */
+div:has(search) {
+    grid-area: herramientas;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 1em;
+    justify-self: end;
+    margin: 0.5em 1em;
+}
+
+/* P9 Ejercicio 4: borde del buscador */
+/* Especificidad: 001 */
+search {
+    border: 0.1em solid var(--color-principal);
+}
+
+/* Especificidad: 003 */
+body > header ~ nav {
+    grid-area: migas;
+    padding: 0 1em;
+}
+
+/* Especificidad: 002 */
+body > main {
+    grid-area: contenido;
+    padding: 0 1em;
+}
+
+/* Especificidad: 002 */
+body > footer {
+    grid-area: pie;
+}
+
+/* ---------------------------------------------------------------- */
+/* Ejercicio 7: distribución de la cabecera y el pie (Flexbox)      */
+/* ---------------------------------------------------------------- */
+
+/* Especificidad: 001 */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1em;
+}
+
+/* Especificidad: 003 */
+header nav a {
+    padding: 0.5em;
+}
+
+/* P9 Ejercicio 3: el botón del menú solo se ve en dispositivos móviles */
+/* Especificidad: 002 */
+header > button {
+    display: none;
+}
+
+/* Especificidad: 001 */
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 0.5em;
+}
+
+/* Especificidad: 002 */
+footer p {
+    margin: 0 0 0.25em 0;
+}
+
+/* ---------------------------------------------------------------- */
+/* Ejercicio 3: datos personales del ciclista (Flexbox)             */
+/* ---------------------------------------------------------------- */
+
+/* Especificidad: 002 */
+section:has(picture) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+/* Especificidad: 003 */
+section:has(picture) > h3 {
+    flex-basis: 100%;
+}
+
+/* Especificidad: 003 */
+section:has(picture) > picture {
+    order: 1;
+}
+
+/* Especificidad: 003 */
+section:has(picture) > ul {
+    order: 2;
+    list-style: none;
+}
+
+/* ---------------------------------------------------------------- */
+/* Ejercicio 4: apartado Multimedia (Flexbox)                       */
+/* ---------------------------------------------------------------- */
+
+/* Especificidad: 002 */
+section:has(video) {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* ---------------------------------------------------------------- */
+/* Ejercicio 5: alineación de corredores del equipo (Grid Layout)   */
+/* ---------------------------------------------------------------- */
+
+/* Especificidad: 003 */
+section:has(article + article) {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    justify-items: center;
+    align-items: center;
+    gap: 1em;
+}
+
+/* Especificidad: 004 */
+section:has(article + article) > h3 {
+    grid-column: 1 / -1;
+}
+
+/* ---------------------------------------------------------------- */
+/* Ejercicio 10 (opcional): formulario de juegos en columna         */
+/* ---------------------------------------------------------------- */
+
+/* Especificidad: 001 */
+form {
+    display: flex;
+    flex-direction: column;
+    width: fit-content;
+    max-width: 100%;
+}
+
+/* Especificidad: 002 */
+form > fieldset {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Especificidad: 003 */
+form > fieldset > label {
+    margin-top: 0.5em;
+}
+
+/* Especificidad: 003 */
+form > fieldset > fieldset {
+    border: none;
+    margin-top: 0.5em;
+}
+
+/* Especificidad: 002 */
+form > button {
+    align-self: center;
+    margin-top: 0.5em;
+}
+
+/* P10 Ejercicio 5: contenedor del mapa dinámico de Leaflet */
+/* Especificidad: 003 */
+main > section > div {
+    width: 640px;
+    height: 400px;
+}
+
+/* ---------------------------------------------------------------- */
+/* Ejercicio 9: adaptabilidad general (Media Queries)               */
+/* ---------------------------------------------------------------- */
+
+/* Tabletas: ancho de la ventana gráfica igual o inferior a 1024px */
+@media (max-width: 1024px) {
+    /* Especificidad: 003 */
+    section:has(article + article) {
+        grid-template-columns: repeat(2, 1fr); /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(4, 1fr) */
+    }
+
+    /* P11: el área Herramientas se comporta igual que la cabecera */
+    /* Especificidad: 001, 002 */
+    header,
+    div:has(search) {
+        flex-direction: column; /*ADVERTENCIA: redefinición de la propiedad con valor original row en div:has(search) */
+    }
+
+    /* Especificidad: 002 */
+    header > button {
+        display: block; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        margin-bottom: 0.5em;
+    }
+
+    /* Especificidad: 002 */
+    header nav {
+        display: none;
+        justify-content: space-evenly;
+        align-self: stretch;
+    }
+
+    /* Especificidad: 011 */
+    nav.abierto {
+        display: flex; /*ADVERTENCIA: redefinición de la propiedad con valor original none */
+        flex-direction: column;
+        gap: 0.5em;
+    }
+
+    /* Especificidad: 003 */
+    body > header ~ nav {
+        display: none;
+    }
+}
+
+/* Dispositivos móviles: ancho de la ventana gráfica igual o inferior a 768px */
+@media (max-width: 768px) {
+    /* Especificidad: 003 */
+    section:has(article + article) {
+        grid-template-columns: 1fr; /*ADVERTENCIA: redefinición de la propiedad con valor original repeat(2, 1fr) (media query de tabletas) */
+    }
+
+    /* El botón del menú y el menú desplegable heredan las reglas de la media query de tabletas */
+    /* Especificidad: 002 */
+    header nav {
+        align-items: center;
+    }
+
+    /* Especificidad: 003 */
+    section:has(video) > video {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Especificidad: 003 */
+    section:has(video) > audio {
+        max-width: 100%;
+    }
+
+    /* P10 Ejercicio 1: el carrusel de imágenes ocupa todo el ancho de la pantalla */
+    /* Especificidad: 003 */
+    article h2 + img {
+        width: 100%;
+        height: auto;
+    }
+
+    /* P10 Ejercicio 5: el mapa dinámico ocupa todo el ancho de la pantalla */
+    /* Especificidad: 003 */
+    main > section > div {
+        width: 100%; /*ADVERTENCIA: redefinición de la propiedad con valor original 640px */
+    }
+}

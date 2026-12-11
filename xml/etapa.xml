@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE etapa SYSTEM "etapa.dtd">
+<etapa>
+
+    <!-- FICHA TÉCNICA -->
+
+    <nombre>Dos Hermanas a Sevilla</nombre>
+    <numero>17</numero>
+    <longitud unidad="km">185</longitud>
+    <fecha>2026-09-09</fecha>
+    <ganador>
+        <tiempo>04:07:15</tiempo>
+        <velocidad_media unidad="km/h">44.9</velocidad_media>
+    </ganador>
+    <desnivel unidad="m">1084</desnivel>
+    <ciudad_salida>Dos Hermanas</ciudad_salida>
+    <ciudad_llegada>Sevilla</ciudad_llegada>
+    <tipo>llana</tipo>
+    
+    <referencias>
+        <referencia>https://www.doshermanas.es</referencia>
+        <referencia>https://www.sevilla.org</referencia>
+        <referencia>https://www.dipusevilla.es</referencia>
+    </referencias>
+    
+    <!-- GALERÍA -->
+
+    <galeria_fotografias>
+        <fotografia>img1.jpg</fotografia>
+        <fotografia>img2.jpg</fotografia>
+        <fotografia>img3.jpg</fotografia>
+    </galeria_fotografias>
+    
+    <galeria_videos>
+        <video>salida_etapa.mp4</video>
+    </galeria_videos>
+    
+    <galeria_sonidos>
+        <sonido>audio_resumen.mp3</sonido>
+    </galeria_sonidos>
+    
+    <!-- MAPEADO -->
+
+    <coordenadas_salida>
+        <longitud_geo unidad="grados decimales">-5.9411</longitud_geo>
+        <latitud unidad="grados decimales">37.3112</latitud>
+        <altitud unidad="m">33</altitud>
+    </coordenadas_salida>
+    
+    <coordenadas_meta>
+        <longitud_geo unidad="grados decimales">-5.9928</longitud_geo>
+        <latitud unidad="grados decimales">37.3778</latitud>
+        <altitud unidad="m">10</altitud>
+    </coordenadas_meta>
+    
+    <hitos>
+        <hito>
+            <nombre_hito>San José de la Rinconada</nombre_hito>
+            <tipo_hito>Sprint intermedio</tipo_hito>
+            <longitud_geo unidad="grados decimales">-5.9417</longitud_geo>
+            <latitud unidad="grados decimales">37.4865</latitud>
+            <altitud unidad="m">12</altitud>
+            <distancia unidad="km">165.0</distancia>
+        </hito>
+    </hitos>
+    
+    <puntos_anonimos>
+        <punto>
+            <nombre_punto>Los Palacios y Villafranca</nombre_punto>
+            <longitud_geo unidad="grados decimales">-5.9245</longitud_geo>
+            <latitud unidad="grados decimales">37.1582</latitud>
+            <altitud unidad="m">10</altitud>
+            <distancia unidad="km">6.5</distancia>
+        </punto>
+        <punto>
+            <longitud_geo unidad="grados decimales">-5.9000</longitud_geo>
+            <latitud unidad="grados decimales">37.1659</latitud>
+            <altitud unidad="m">10</altitud>
+            <distancia unidad="km">9.2</distancia>
+        </punto>
+        <punto>
+            <longitud_geo unidad="grados decimales">-5.7824</longitud_geo>
+            <latitud unidad="grados decimales">37.1851</latitud>
+            <altitud unidad="m">51</altitud>
+            <distancia unidad="km">19.1</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>Utrera</nombre_punto>
+            <longitud_geo unidad="grados decimales">-5.7818</longitud_geo>
+            <latitud unidad="grados decimales">37.1825</latitud>
+            <altitud unidad="m">36</altitud>
+            <distancia unidad="km">19.6</distancia>
+        </punto>
+        <punto>
+            <longitud_geo unidad="grados decimales">-5.7697</longitud_geo>
+            <latitud unidad="grados decimales">37.1608</latitud>
+            <altitud unidad="m">57</altitud>
+            <distancia unidad="km">24.2</distancia>
+        </punto>
+        <punto>
+            <longitud_geo unidad="grados decimales">-5.6409</longitud_geo>
+            <latitud unidad="grados decimales">37.0823</latitud>
+            <altitud unidad="m">95</altitud>
+            <distancia unidad="km">39.8</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>El Coronil</nombre_punto>
+            <longitud_geo unidad="grados decimales">-5.6330</longitud_geo>
+            <latitud unidad="grados decimales">37.0797</latitud>
+            <altitud unidad="m">117</altitud>
+            <distancia unidad="km">40.6</distancia>
+        </punto>
+        <punto>
+            <longitud_geo unidad="grados decimales">-5.5385</longitud_geo>
+            <latitud unidad="grados decimales">37.0631</latitud>
+            <altitud unidad="m">178</altitud>
+            <distancia unidad="km">50.5</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>Caleras de la Sierra</nombre_punto>
+            <longitud_geo unidad="grados decimales">-5.5062</longitud_geo>
+            <latitud unidad="grados decimales">37.0887</latitud>
+            <altitud unidad="m">201</altitud>
+            <distancia unidad="km">55.0</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>Guadaira</nombre_punto>
+            <longitud_geo unidad="grados decimales">-5.4724</longitud_geo>
+            <latitud unidad="grados decimales">37.1055</latitud>
+            <altitud unidad="m">209</altitud>
+            <distancia unidad="km">58.0</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>Morón de la Frontera</nombre_punto>
+            <longitud_geo unidad="grados decimales">-5.4560</longitud_geo>
+            <latitud unidad="grados decimales">37.1215</latitud>
+            <altitud unidad="m">197</altitud>
+            <distancia unidad="km">60.3</distancia>
+        </punto>
+        <punto>
+            <longitud_geo unidad="grados decimales">-5.5865</longitud_geo>
+            <latitud unidad="grados decimales">37.1437</latitud>
+            <altitud unidad="m">99</altitud>
+            <distancia unidad="km">72.5</distancia>
+        </punto>
+        <punto>
+            <longitud_geo unidad="grados decimales">-5.7079</longitud_geo>
+            <latitud unidad="grados decimales">37.2278</latitud>
+            <altitud unidad="m">64</altitud>
+            <distancia unidad="km">88.0</distancia>
+        </punto>
+        <punto>
+            <longitud_geo unidad="grados decimales">-5.8327</longitud_geo>
+            <latitud unidad="grados decimales">37.3407</latitud>
+            <altitud unidad="m">69</altitud>
+            <distancia unidad="km">105.0</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>Alcalá de Guadaíra</nombre_punto>
+            <longitud_geo unidad="grados decimales">-5.8408</longitud_geo>
+            <latitud unidad="grados decimales">37.3398</latitud>
+            <altitud unidad="m">68</altitud>
+            <distancia unidad="km">105.8</distancia>
+        </punto>
+        <punto>
+            <longitud_geo unidad="grados decimales">-5.8152</longitud_geo>
+            <latitud unidad="grados decimales">37.3513</latitud>
+            <altitud unidad="m">107</altitud>
+            <distancia unidad="km">109.4</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>Mairena del Alcor</nombre_punto>
+            <longitud_geo unidad="grados decimales">-5.7489</longitud_geo>
+            <latitud unidad="grados decimales">37.3731</latitud>
+            <altitud unidad="m">132</altitud>
+            <distancia unidad="km">115.6</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>El Viso del Alcor</nombre_punto>
+            <longitud_geo unidad="grados decimales">-5.7225</longitud_geo>
+            <latitud unidad="grados decimales">37.3892</latitud>
+            <altitud unidad="m">168</altitud>
+            <distancia unidad="km">119.1</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>Carmona</nombre_punto>
+            <longitud_geo unidad="grados decimales">-5.6413</longitud_geo>
+            <latitud unidad="grados decimales">37.4718</latitud>
+            <altitud unidad="m">207</altitud>
+            <distancia unidad="km">130.3</distancia>
+        </punto>
+        <punto>
+            <longitud_geo unidad="grados decimales">-5.6724</longitud_geo>
+            <latitud unidad="grados decimales">37.4880</latitud>
+            <altitud unidad="m">130</altitud>
+            <distancia unidad="km">134.0</distancia>
+        </punto>
+        <punto>
+            <longitud_geo unidad="grados decimales">-5.8715</longitud_geo>
+            <latitud unidad="grados decimales">37.5501</latitud>
+            <altitud unidad="m">20</altitud>
+            <distancia unidad="km">154.0</distancia>
+        </punto>
+        <punto>
+            <longitud_geo unidad="grados decimales">-5.9411</longitud_geo>
+            <latitud unidad="grados decimales">37.4998</latitud>
+            <altitud unidad="m">15</altitud>
+            <distancia unidad="km">163.0</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>La Rinconada</nombre_punto>
+            <longitud_geo unidad="grados decimales">-5.9815</longitud_geo>
+            <latitud unidad="grados decimales">37.4867</latitud>
+            <altitud unidad="m">12</altitud>
+            <distancia unidad="km">168.1</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>Entrada en Sevilla</nombre_punto>
+            <longitud_geo unidad="grados decimales">-5.9718</longitud_geo>
+            <latitud unidad="grados decimales">37.4402</latitud>
+            <altitud unidad="m">9</altitud>
+            <distancia unidad="km">174.7</distancia>
+        </punto>
+        <punto>
+            <nombre_punto>Ronda de Triana</nombre_punto>
+            <longitud_geo unidad="grados decimales">-5.9757</longitud_geo>
+            <latitud unidad="grados decimales">37.3978</latitud>
+            <altitud unidad="m">10</altitud>
+            <distancia unidad="km">180.7</distancia>
+        </punto>
+    </puntos_anonimos>
+
+    <!-- CLASIFICACIONES -->
+
+    <clasificacion_etapa_individual>
+        <ciclista posicion="1">
+            <nombre_ciclista>J. Brennan</nombre_ciclista>
+            <equipo_ciclista>Team Visma | Lease a Bike</equipo_ciclista>
+            <tiempo>04:07:15</tiempo>
+        </ciclista>
+        <ciclista posicion="2">
+            <nombre_ciclista>J. Meeus</nombre_ciclista>
+            <equipo_ciclista>Red Bull - Bora - Hansgrohe</equipo_ciclista>
+            <diferencia_tiempo>+00:00:00</diferencia_tiempo>
+        </ciclista>
+        <ciclista posicion="3">
+            <nombre_ciclista>M. Cort Nielsen</nombre_ciclista>
+            <equipo_ciclista>Uno-X Mobility</equipo_ciclista>
+            <diferencia_tiempo>+00:00:00</diferencia_tiempo>
+        </ciclista>
+    </clasificacion_etapa_individual>
+
+    <clasificacion_general_individual>
+        <ciclista posicion="1">
+            <nombre_ciclista>E. Mas</nombre_ciclista>
+            <equipo_ciclista>Movistar Team</equipo_ciclista>
+            <tiempo>60:09:44</tiempo>
+        </ciclista>
+        <ciclista posicion="2">
+            <nombre_ciclista>F. Gall</nombre_ciclista>
+            <equipo_ciclista>Decathlon CMA CGM Team</equipo_ciclista>
+            <diferencia_tiempo>+00:02:06</diferencia_tiempo>
+        </ciclista>
+        <ciclista posicion="3">
+            <nombre_ciclista>P. Roglic</nombre_ciclista>
+            <equipo_ciclista>Red Bull - Bora - Hansgrohe</equipo_ciclista>
+            <diferencia_tiempo>+00:02:10</diferencia_tiempo>
+        </ciclista>
+    </clasificacion_general_individual>
+
+    <clasificacion_general_equipos>
+        <equipo posicion="1">
+            <nombre_equipo>Decathlon CMA CGM Team</nombre_equipo>
+            <tiempo>180:49:41</tiempo>
+        </equipo>
+        <equipo posicion="2">
+            <nombre_equipo>XDS Astana Team</nombre_equipo>
+            <diferencia_tiempo>+00:57:32</diferencia_tiempo>
+        </equipo>
+        <equipo posicion="3">
+            <nombre_equipo>Bahrain Victorious</nombre_equipo>
+            <diferencia_tiempo>+01:11:15</diferencia_tiempo>
+        </equipo>
+    </clasificacion_general_equipos>
+</etapa>

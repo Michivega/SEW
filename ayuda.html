@@ -1,0 +1,108 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ayuda</title>
+
+    <meta name="author" content="Miguel González Sáez-Benito" />
+    <meta name="description" content="Documento ayuda.html del proyecto LaVuelta2026" />
+   
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon.ico" />
+
+    <!--Enlace a los scripts-->
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de ayuda.html  -->
+    <header>
+        <h1><a href="index.html" title="Página de inicio del proyecto LaVuelta2026">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página de inicio del proyecto LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" title="Información sobre el ciclista">Ciclista</a>
+            <a href="equipo.html" title="Información sobre el equipo del ciclista">Equipo</a>
+            <a href="etapa.html" title="Información sobre la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Información meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de La Vuelta 2026">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos sobre La Vuelta 2026">Juegos</a>
+            <a href="ayuda.html" aria-current="page" title="Ayuda sobre el uso del proyecto LaVuelta2026">Ayuda</a>
+        </nav>
+    </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona privada de administración de la base de datos"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+    </div>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html" title="Página de inicio del proyecto LaVuelta2026">Inicio</a> &gt;&gt; </li>
+            <li>Ayuda</li>
+        </ol>
+    </nav>
+
+    <main>
+        <h2>Ayuda</h2>
+
+        <section>
+            <h3>Inicio</h3>
+            <p>Es la página principal del proyecto. Muestra un carrusel con cinco fotografías recientes de La Vuelta 2026 obtenidas del servicio web de Flickr, que cambian automáticamente cada tres segundos y que en los móviles ocupan todo el ancho de la pantalla. Debajo del carrusel aparece la sección Noticias, con las últimas noticias sobre La Vuelta y el equipo Decathlon CMA CGM Team obtenidas del servicio TheNewsApi: para cada noticia se muestra su titular, su entradilla y un enlace a la fuente original. Si alguno de los servicios no está disponible se muestra un mensaje en su lugar.</p>
+        </section>
+
+        <section>
+            <h3>Ciclista</h3>
+            <p>Muestra la información del ciclista Oscar Chamberlain: sus datos personales junto a su fotografía, que se adapta al tamaño de la pantalla del dispositivo (móvil, tablet u ordenador), los equipos en los que ha corrido y sus resultados de la temporada 2025. En la sección Multimedia encontrará un enlace a la página de su equipo, el Decathlon CMA CGM Team, en la web oficial de La Vuelta, el vídeo de presentación del equipo en La Vuelta 2026 y un audio con la historia del equipo, que puede reproducir con sus controles.</p>
+        </section>
+
+        <section>
+            <h3>Equipo</h3>
+            <p>Presenta el equipo del ciclista, el Decathlon CMA CGM Team. Al cargar la página se añade automáticamente una sección con el nombre del equipo, su código UCI y el país al que representa, el nombre de su director deportivo, su categoría y un enlace a la ficha del equipo en la web oficial de La Vuelta. Debajo se muestra la alineación de corredores que participa en La Vuelta 2026, leída del archivo de datos oficial de la carrera. Cada uno de los ocho corredores se muestra, ordenado por dorsal, en una tarjeta con su nombre y apellidos, un icono, su dorsal, su fecha de nacimiento y su nacionalidad.</p>
+        </section>
+
+        <section>
+            <h3>Etapa</h3>
+            <p>Muestra la información de la etapa 17 de La Vuelta 2026, entre Dos Hermanas y Sevilla. Al abrir la página pulse el botón «Selecciona el archivo xml de la etapa» y elija el archivo etapaEsquema.xml de la carpeta xml del proyecto. Una vez leído, el título pasa a indicar el número, la salida, la meta y la fecha de la etapa, desaparece el selector de archivos y se añaden varias secciones: Datos (longitud, desnivel, coordenadas de salida y meta, tiempo del ganador y enlaces de referencia, que se abren en una nueva pestaña), Clasificaciones (de la etapa, general y general por equipos), Multimedia (fotografías, vídeo y audio de la etapa), Altimetría (gráfico del perfil de la etapa) y Mapa dinámico, donde puede desplazarse y hacer zoom sobre el recorrido completo de la etapa, marcado con una línea roja, con un marcador en el punto de salida.</p>
+        </section>
+
+        <section>
+            <h3>Meteorología</h3>
+            <p>Muestra información sobre Dos Hermanas, la ciudad de salida de la etapa 17 de La Vuelta 2026. Al cargar la página se añade automáticamente una sección con el nombre de la ciudad y su país, su gentilicio, su número de habitantes y las coordenadas geográficas (longitud, latitud y altitud) del punto de salida de la etapa. Debajo se muestra la sección «El tiempo meteorológico hoy», con la fecha actual, un icono que representa el estado del cielo y el tiempo en ese momento en el punto de salida, obtenido del servicio OpenWeatherMap: temperatura, sensación térmica, humedad, presión atmosférica, velocidad y dirección del viento y horas de salida y puesta del sol.</p>
+        </section>
+
+        <section>
+            <h3>Clasificaciones</h3>
+            <p>Muestra las clasificaciones oficiales de La Vuelta 2026 almacenadas en la base de datos del proyecto, tras la última etapa cargada: la clasificación de la etapa, la clasificación general individual (con las bonificaciones y penalizaciones aplicadas y sin los corredores que han abandonado) y la clasificación general por equipos (suma de los tres mejores tiempos de cada equipo en cada etapa). El título indica el número de etapa, su salida, su llegada y su fecha. Si la base de datos todavía no tiene clasificaciones cargadas se muestra un aviso: un administrador debe cargarlas antes desde la zona Admin.</p>
+        </section>
+
+        <section>
+            <h3>Juegos</h3>
+            <p>Contiene el juego «¿Conoces la etapa?», un formulario con preguntas sobre la etapa 17 de La Vuelta 2026 (Dos Hermanas - Sevilla). Responda a las preguntas, indique la dureza que asigna a la etapa, escriba una breve descripción y su nombre, y pulse el botón de envío. Debajo del formulario aparecerá un mensaje con su nombre, los puntos obtenidos por las respuestas correctas, la dureza asignada y su descripción. Puede corregir sus respuestas y volver a enviarlas tantas veces como quiera.</p>
+        </section>
+
+        <section>
+            <h3>Ayuda</h3>
+            <p>Este documento explica el contenido y el funcionamiento de cada una de las opciones del menú de navegación del proyecto LaVuelta2026. Consulte la sección correspondiente a cada opción para saber qué información encontrará en ella y cómo utilizarla. En los móviles y tabletas el menú de navegación está oculto: pulse el botón ☰ situado bajo el título para desplegarlo y el botón x para volver a ocultarlo. Debajo de la cabecera de todos los documentos hay un buscador: escriba un texto y pulse Intro o el icono de la lupa para resaltar todas sus apariciones en el documento; cada nueva búsqueda elimina el resaltado de la anterior. Junto al buscador se encuentra el enlace Admin, que lleva a la zona privada de administración: tras iniciar sesión con un usuario administrador permite crear, borrar y reinicializar la base de datos, cargar en ella las etapas (CSV), los equipos y corredores (JSON) y los abandonos (XML), y obtener de la web oficial de La Vuelta las clasificaciones de todas las etapas hasta la indicada. Al final de todos los documentos encontrará un pie de página con el nombre del autor del proyecto y un enlace a su correo electrónico para ponerse en contacto con él.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Miguel González Sáez-Benito</p>
+        <address>
+            <a href="mailto:UO307498@uniovi.es" title="Enviar un correo electrónico al autor del proyecto">UO307498@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>

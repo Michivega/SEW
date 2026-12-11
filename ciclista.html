@@ -1,0 +1,152 @@
+<!DOCTYPE HTML>
+
+<html lang="es">
+<head>
+    <!-- Datos que describen el documento -->
+    <meta charset="UTF-8" />
+    <title>LaVuelta2026:Ciclista</title>
+
+    <meta name="author" content="Miguel González Sáez-Benito" />
+    <meta name="description" content="Documento ciclista.html del proyecto LaVuelta2026" />
+    
+    <meta name ="viewport" content ="width=device-width, initial-scale=1.0" />
+
+    <!--Enlace a las hojas de estilo-->
+    <link rel="stylesheet" type="text/css" href="estilo/estilo.css" />
+    <link rel="stylesheet" type="text/css" href="estilo/layout.css" />
+    <link rel="icon" href="multimedia/favicon.ico" />
+
+    <!--Enlace a los scripts-->
+    <script src="js/menu.js" defer></script>
+    <script src="js/buscador.js" defer></script>
+</head>
+
+<body>
+   <!-- contenido de ciclista.html  -->
+    <header>
+        <h1><a href="index.html" title="Página de inicio del proyecto LaVuelta2026">LaVuelta2026</a></h1>
+        <button type="button" aria-label="Abrir menú de navegación" aria-expanded="false">☰</button>
+        <nav>
+            <a href="index.html" title="Página de inicio del proyecto LaVuelta2026">Inicio</a>
+            <a href="ciclista.html" aria-current="page" title="Información sobre el ciclista">Ciclista</a>
+            <a href="equipo.html" title="Información sobre el equipo del ciclista">Equipo</a>
+            <a href="etapa.html" title="Información sobre la etapa">Etapa</a>
+            <a href="meteorologia.html" title="Información meteorológica de la etapa">Meteorología</a>
+            <a href="clasificaciones.php" title="Clasificaciones de La Vuelta 2026">Clasificaciones</a>
+            <a href="juegos.html" title="Juegos sobre La Vuelta 2026">Juegos</a>
+            <a href="ayuda.html" title="Ayuda sobre el uso del proyecto LaVuelta2026">Ayuda</a>
+        </nav>
+    </header>
+
+    <!-- Herramientas -->
+    <div>
+        <search aria-label="Buscador">
+            <label for="busqueda"><img src="multimedia/buscador.png" alt="icono lupa" width="16" height="16" /></label>
+            <input type="search" id="busqueda" aria-label="Buscar" placeholder="Buscar…" />
+        </search>
+        <a href="php/admin.php" title="Zona privada de administración de la base de datos"><img src="multimedia/admin.png" alt="icono admin" width="16" height="16" /> Admin</a>
+    </div>
+
+    <nav aria-label="migas">
+        <ol>
+            <li><a href="index.html" title="Página de inicio del proyecto LaVuelta2026">Inicio</a> &gt;&gt; </li>
+            <li>Ciclista</li>
+        </ol>
+    </nav>
+
+    <main>
+        <h2>Oscar Chamberlain</h2>
+
+        <section>
+            <h3>Datos personales</h3>
+            <ul>
+                <li>Andrew Oscar Chamberlain</li>
+                <li>15/01/2005</li>
+                <li>Australia</li>
+                <li>Decathlon CMA CGM Team</li>
+                <li>Dorsal: 43</li>
+            </ul>
+            <picture>
+                <!-- para móviles, pantallas de hasta 768px -->
+                <source srcset="multimedia/ciclista-movil.png" media="(max-width: 768px)" width="150" height="228" />
+                <!-- para tablets, pantallas de hasta 1024px -->
+                <source srcset="multimedia/ciclista-tablet.png" media="(max-width: 1024px)" width="225" height="341" />
+                <!-- para el resto de dispositivos -->
+                <img src="multimedia/ciclista.png" width="300" height="455" alt="Fotografía de Oscar Chamberlain con el maillot del Decathlon CMA CGM Team" />
+            </picture>
+        </section>
+
+        <section>
+            <h3>Datos equipos</h3>
+            <ol>
+                <li>Decathlon CMA CGM Team</li>
+                <li>Decathlon AG2R La Mondiale Team</li>
+                <li>Decathlon AG2R La Mondiale Development Team</li>
+                <li>AG2R Citroën U19 Team</li>
+                <li>Cannibal Team</li>
+            </ol>
+        </section>
+
+        <section>
+            <h3>Temporada 2025</h3>
+            <table>
+                <caption>Resultados de Oscar Chamberlain en la temporada 2025 (número o puesto obtenido)</caption>
+                <tr>
+                    <th scope="col" id="datos">Datos</th>
+                    <th scope="col" id="resultados">Resultados</th>
+                </tr>
+                <tr>
+                    <th scope="row" id="victorias" headers="datos">Victorias</th>
+                    <td headers="resultados victorias">0</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="podios" headers="datos">Podios</th>
+                    <td headers="resultados podios">0</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="luxemburgo4" headers="datos">Tour de Luxembourg, etapa 4</th>
+                    <td headers="resultados luxemburgo4">5</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="aquitania3" headers="datos">TPC Nouvelle-Aquitaine, etapa 3</th>
+                    <td headers="resultados aquitania3">11</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="dunkerque3" headers="datos">4 Jours de Dunkerque, etapa 3</th>
+                    <td headers="resultados dunkerque3">19</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="aquitaniaGeneral" headers="datos">TPC Nouvelle-Aquitaine, general</th>
+                    <td headers="resultados aquitaniaGeneral">21</td>
+                </tr>
+                <tr>
+                    <th scope="row" id="luxemburgo3" headers="datos">Tour de Luxembourg, etapa 3</th>
+                    <td headers="resultados luxemburgo3">24</td>
+                </tr>
+            </table>
+        </section>
+
+        <section>
+            <h3>Multimedia</h3>
+            <p>Equipo <a href="https://www.lavuelta.es/es/equipo/DCT/decathlon-cma-cgm-team" title="Página del Decathlon CMA CGM Team en la web oficial de La Vuelta">Decathlon CMA CGM Team</a> en la Vuelta Ciclista a España 2026.</p>
+            <video controls poster="multimedia/poster_presentacion.png">
+                <source src="multimedia/presentacion_equipo.mp4" type="video/mp4" />
+                <source src="multimedia/presentacion_equipo.webm" type="video/webm" />
+                Su navegador no soporta el elemento video
+            </video>
+            <audio controls>
+                <source src="multimedia/audio-equipo.mp3" type="audio/mpeg" />
+                <source src="multimedia/audio-equipo.wav" type="audio/wav" />
+                Su navegador no soporta el elemento audio
+            </audio>
+        </section>
+    </main>
+
+    <footer>
+        <p>Miguel González Sáez-Benito</p>
+        <address>
+            <a href="mailto:UO307498@uniovi.es" title="Enviar un correo electrónico al autor del proyecto">UO307498@uniovi.es</a>
+        </address>
+    </footer>
+</body>
+</html>
