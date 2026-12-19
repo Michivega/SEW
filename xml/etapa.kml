@@ -371,6 +371,22 @@
       </Point>
     </Placemark>
     <Placemark>
+      <name>San José de la Rinconada</name>
+      <description>Sprint intermedio. Km 165.0</description>
+      <Style>
+        <IconStyle>
+          <color>ffff0000</color>
+          <Icon>
+            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
+          </Icon>
+        </IconStyle>
+      </Style>
+      <Point>
+        <coordinates>-5.9417,37.4865,12.0</coordinates>
+        <altitudeMode>relativeToGround</altitudeMode>
+      </Point>
+    </Placemark>
+    <Placemark>
       <name>La Rinconada</name>
       <description>Punto anónimo. Km 168.1</description>
       <Style>
@@ -415,22 +431,6 @@
       </Style>
       <Point>
         <coordinates>-5.9757,37.3978,10.0</coordinates>
-        <altitudeMode>relativeToGround</altitudeMode>
-      </Point>
-    </Placemark>
-    <Placemark>
-      <name>San José de la Rinconada</name>
-      <description>Sprint intermedio. Km 165.0</description>
-      <Style>
-        <IconStyle>
-          <color>ffff0000</color>
-          <Icon>
-            <href>http://maps.google.com/mapfiles/kml/pushpin/wht-pushpin.png</href>
-          </Icon>
-        </IconStyle>
-      </Style>
-      <Point>
-        <coordinates>-5.9417,37.4865,12.0</coordinates>
         <altitudeMode>relativeToGround</altitudeMode>
       </Point>
     </Placemark>
